@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: chartreuse;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .bio {
+            flex: 1;
+            margin-left: 20px;
+        }
+        .lists {
+            display: flex;
+            margin-top: 20px;
+            border-top: 2px solid black;
+            border-bottom: 2px solid black;
+        }
+        .list-box {
+            flex: 1;
+            padding: 20px;
+            border-right: 2px solid black;
+        }
+
+        .list-box:last-child {
+            border-right: none;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+            background-color: aqua;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        .social {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+            border-top: 2px solid black;
+            padding-top: 15px;
+        }
+
+        .social-item {
+            text-align: center;
+        }
+
+        .icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: lightgray;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: auto;
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top">
+        <div class="profile-pic">
+            <img src="ama.jpg">
+        </div>
+
+        <div class="bio">
+            <p>Name: Amanya Rinah</p>
+            <p>Biodata:<br> Computer science student 
+                <br>kyambogo University</p>
+        </div>
+     <div class="lists">
+        <div class="list-box">
+            <p>schools</p>
+            <ol>
+                <li>Kyambogo University</li>
+                <li>Immaculate Heart Girls' Schools</li>
+                <li>St.Maria Goretti Primary school</li>
+            </ol>
+        </div>
+
+        <div class="list-box">
+            <p>skills</p>
+            <ul>
+                <li>web designing</li>
+                <li>Data analyst</li>
+                <li>programming</li>
+            </ul>
+        </div>
+    </div>
+    <table>
+        <tr>
+            <th>year</th>
+            <th>School</th>
+            <th>Award</th>
+        </tr>
+        <tr>
+            <td>2024-to date</td>
+            <td>Kyambogo University</td>
+            <td>Degree</td>
+
+        </tr>
+        <tr>
+            <td>2021-2023</td>
+            <td>Immaculate Heart Girls School</td>
+            <td>UACE</td>
+        </tr>
+        <tr>
+            <td>2017-2021</td>
+            <td>Immaculate Heart Girls School</td>
+            <td>UCE</td>
+        </tr>
+        <tr>
+            <td>2010-2016</td>
+            <td>St.Maria Goretti Primary School</td>
+            <td>PLE</td>
+        </tr>
+    
+    </table>
+    <div class="social">
+        <div class="social-item">
+            <p>Contact / Phone</p>
+            <p>+256 701547375/+256 777106166</p>
+            <div class="icon">
+                <img src="download (2).jpg" height="50px" width="50px">
+
+            </div>
+        </div>
+
+        <div class="social-item">
+            <p>Twitter</p>
+            <p>Amrynah13</p>
+            <div class="icon">
+                <img src="X Logo (Twitter _ 01).jpg" height="50px" width="50px">
+            </div>
+        </div>
+
+        <div class="social-item">
+            <p>Instagram</p>
+            <p>Am Rinah</p>
+            <div class="icon">
+                <img src="download.jpg" height="50px" width="50px">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
